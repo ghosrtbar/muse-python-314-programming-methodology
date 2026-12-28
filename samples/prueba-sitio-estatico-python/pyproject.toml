@@ -1,0 +1,6 @@
+[project]
+name = "prueba-sitio-estatico-python"
+version = "0.1.0"
+description = "Generador de sitios estáticos en Python, solo std"
+requires-python = ">=3.13"
+dependencies = []
