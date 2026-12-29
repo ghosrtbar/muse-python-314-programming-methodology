@@ -52,8 +52,7 @@ límites.
 ## Demostración frente a la beta
 
 Esta demo muestra el problema, resultados y dos
-muestras ejecutables. La beta contiene la metodología; no se detalla aquí
-y seguirá expandiéndose.
+muestras ejecutables. La beta contiene la metodología. Está organizada por función —la metodología explica, el proceso ejecuta, los criterios evalúan— con paquetes separados y autónomos por idioma. No se detalla aquí y seguirá expandiéndose.
 
 ## Otras demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
