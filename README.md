@@ -36,8 +36,8 @@ output on 3.13 and 3.14 (this repo pins 3.14).
   — static site generator with incremental rebuilds and broken-link
   detection. Run its tests the same way (`test_sitio`).
 
-Each sample includes a report (`INFORME.md`, in Spanish) with its
-figures and limits.
+Each sample includes a report in English (`REPORT.md`) and in
+Spanish (`INFORME.md`) with its figures and limits.
 
 ## Also tested by another agent
 
