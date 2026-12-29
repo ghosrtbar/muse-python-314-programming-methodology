@@ -37,8 +37,8 @@ la misma salida del ejemplo en 3.13 y 3.14 (este repo fija 3.14).
   — generador de sitio estático con reconstrucción incremental y
   detección de enlaces rotos. Tests igual (`test_sitio`).
 
-Cada muestra incluye un informe (`INFORME.md`) con sus cifras y
-límites.
+Cada muestra incluye un informe en español (`INFORME.md`) y en
+inglés (`REPORT.md`) con sus cifras y límites.
 
 ## También probado por otro agente
 
