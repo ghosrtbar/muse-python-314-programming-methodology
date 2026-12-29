@@ -50,8 +50,7 @@ figures and limits.
 ## Demo vs. beta
 
 This demo shows the problem, results and two runnable
-samples. The beta contains the methodology; it is not detailed
-here and will keep expanding.
+samples. The beta contains the methodology. It is organized by function — methodology explains, process executes, criteria evaluate — with separate, self-contained packages per language. It is not detailed here and will keep expanding.
 
 ## Other demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
