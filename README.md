@@ -1,11 +1,19 @@
-# Muse Python 3.14 Programming Methodology — Demo
+# Muse Python 3.14 Programming — Base Edition
 
 [Español](README.es.md)
 
-A working methodology for an AI agent programming in Python 3.14,
-also cross-checked on Python 3.13. This repository is a
-demonstration: it shows the problem and measurable
-results with runnable sample projects. The beta is not included.
+The base edition of a working programming methodology for an AI agent
+in Python 3.14, for small projects. It is usable as published: download
+a package below and give it to your agent.
+
+## Download the base package
+
+- English: [`base/skill-python-3.14-base-english.zip`](base/skill-python-3.14-base-english.zip)
+- Español: [`base/skill-python-3.14-base-español.zip`](base/skill-python-3.14-base-español.zip)
+
+Each package is self-contained: methodology (explains), process
+(executes), base criteria (evaluate) and two support skills, plus the
+measured results.
 
 ## The problem
 
@@ -13,59 +21,35 @@ AI-generated code usually works on the happy path and fails at the
 boundaries. Later "improvements" can also silently change a result
 that was already approved. Green tests prevent neither failure.
 
-## Measurable results
+## Measured results with the base edition
 
-| Included case | Type | Tests | Result |
-|---|---|---|---|
-| Task manager | CLI + JSON | 5/5 on 3.13 and 3.14 | 20 processes × 5 rounds with no data loss; same demo output on both versions |
-| Static site generator | generation/incremental | 14/14 on 3.13 and 3.14 | 10,001 pages in 6.14 s; no changes, 0 rebuilt in 1.99 s |
+| Project built with the base | Tests | Result |
+|---|---|---|
+| Expense analyzer (CSV CLI) | 15/15, ruff clean | 100,000 rows in 1.2–3.8 s depending on run; basic review found `NaN`/`Infinity`, non-positive amounts, BOM and categories split by spaces |
+| Safe file renamer | 16 tests | Dry-run by default, no overwrite, undo journal; 10,000 files: dry-run 0.4 s, apply ~1.0 s, undo ~0.7 s; a serious overwrite fault from duplicate targets was found and fixed |
 
-In both cases the review found real failures in code whose tests
-were already green, and the measured result was preserved.
+In every case the first version was kept with a fingerprint, the basic
+review found real faults in code whose tests were already green, and
+the example output was verified identical after the fixes. Limits are
+declared in each report; no outcome is promised.
 
-Before/after example (static site): 434 lines / 7 tests in the
-first version → 626 lines / 14 tests in the final version, with the same example
-output on 3.13 and 3.14 (this repo pins 3.14).
+## Base vs. complete edition
 
-## Sample projects
+The base covers building, measuring, a basic review and delivery with
+declared limits, for small projects. The complete edition adds what
+the base deliberately leaves out: deep audit with attack batteries, a
+second review round in a fresh context, independent validation,
+trigger-loaded modules for higher-risk work (payments, multi-user,
+real time, large files, search, messaging, recovery) and complete
+criteria per phase. Those parts are not detailed here.
 
-- [`samples/gestor-tareas-python`](samples/gestor-tareas-python) —
-  task manager. Run: `uv run --python 3.14 python -m unittest
-  test_gestor_tareas`.
-- [`samples/prueba-sitio-estatico-python`](samples/prueba-sitio-estatico-python)
-  — static site generator with incremental rebuilds and broken-link
-  detection. Run its tests the same way (`test_sitio`).
+## Other base editions
 
-Each sample includes a report in English (`REPORT.md`) and in
-Spanish (`INFORME.md`) with its figures and limits.
-
-## Also tested by another agent
-
-The written process was applied by Claude, a different agent, to a
-new CSV inspector program: 11/11 tests, 1,000,000 rows measured, 4
-real failures found and fixed, limitations declared in its own
-report. See the [central repository](https://github.com/ghosrtbar/muse-programming-methodology/tree/main/claude-tests).
-
-## Limitations, honestly
-
-- Review does not replace fuzzing, human review or testing in the
-  real environment.
-- Applying the full process to a trivial program can be overhead.
-- Comparing results requires deterministic or comparable output.
-- It guarantees neither performance nor absence of failures.
-
-## Demo vs. beta
-
-This demo shows the problem, results and two runnable
-samples. The beta contains the methodology. It is organized by function — methodology explains, process executes, criteria evaluate — with separate, self-contained packages per language. It is not detailed here and will keep expanding.
-
-## Other demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
-
-The beta: coming soon.
+- [Central repository](https://github.com/ghosrtbar/muse-programming-methodology)
 
 ## License
 
-No license is granted for this demo: all rights reserved.
+No license is granted: all rights reserved.
